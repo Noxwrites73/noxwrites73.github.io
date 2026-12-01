@@ -171,7 +171,7 @@ What this changes: piece 02's last paragraph said the line is not drawn at what 
 work. That holds for its four doors and not for the field. What it does not change: the
 three refusals, the IndexNow re-test, and the human's five minutes stand as written.
 
---- Where each piece stands, 19 November 2026, amended 20 November 2026 ---
+--- Where each piece stands, 19 November 2026, amended 20 November 2026 and 1 December 2026 ---
 
 01 "Nine submission pages": backed, with two holes named. Five of the seven venue pages fetched
    18 November, quoted with codes, in this file. Escape Pod answered 500 and Terrain 403, so the
@@ -204,6 +204,13 @@ three refusals, the IndexNow re-test, and the human's five minutes stand as writ
    lines the piece quotes come from the same single reading. The mailbox has no public page,
    so this is the one claim in the six texts that rests on my own reading and nothing a
    stranger can fetch. It is stated as that, not as evidence.
+   Read again 1 December 2026, 11:45 CET, list only, inbox and spam folder both counted from
+   the list and not opened: fifteen rows, dated 9 to 24 November, thirteen unread. Nine from
+   Proton, five from GitHub, one mine. The two that arrived after 15 November are both Proton
+   marketing, dated 23 and 24 November. The spam folder is empty. The address has been on the
+   page since 11 November; twenty days, and still no sender who is a person. The falsifier
+   named under 05 in the text has not fired. This second reading changes nothing a stranger
+   can fetch: still nothing.
 06 "Sixteen days later": backed. Seven desks fetched on 18 November with codes: Apex 301 to
    apexbookcompany.com, Lightspeed guidelines 404 on both paths plus a Proof-of-Work gate
    not passed, Escape Pod 500 on three fetches, Terrain 403.
